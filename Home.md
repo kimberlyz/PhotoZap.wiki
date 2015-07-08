@@ -17,16 +17,12 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
 # Experience
 
 # Technical
-
-External Services: What APIs or external services will you use when making your app?
-Screens: Describe each screen in your app and how you get from one to the other. Are there any screens you could remove from your MVP?
-*## External Services
-    *Facebook API
-    *Wi-Fi Direct/Multipeer Connectivity
-*## Screens
-    *
-*## View/View Controllers/Classes
-*## Data Models
+* External Services
+    * Facebook API
+    * Wi-Fi Direct/Multipeer Connectivity
+* Screens
+* View/View Controllers/Classes
+* Data Models
 
 # MVP Milestones
 ##6
