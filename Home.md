@@ -21,6 +21,13 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
     * Facebook API
     * Wi-Fi Direct/Multipeer Connectivity
 * Screens
+    * Album
+    * Take a Photo
+    * Friends
+        * Add Friends
+        * Friend Notification
+    * Album
+    * Connect (Set Default)
 * View/View Controllers/Classes
 * Data Models
 
