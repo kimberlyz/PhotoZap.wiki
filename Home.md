@@ -53,6 +53,8 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
 * Data Models
 
 # MVP Milestones
+Create user and photo classes in parse
+Create 
 ##6
 ##5
 ##4
