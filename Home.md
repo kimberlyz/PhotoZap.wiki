@@ -15,6 +15,18 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
 * Won't use application daily. Will only use it on trips to different locations or trips with friends
 
 # Experience
+Start by describing, almost like you are telling a story, how a typical user will interact with your app. Why will they choose to open it, what will they do when it is open, what is the benefit or outcome of using it, and what should they feel when using it?
+Next list apps you think have a similar look and feel to what you want for your app. Refer back to them for inspiration on how to make interacting with your app consistent and rewarding.
+
+    * Why will they choose to open it?
+        * Just took a group photo. Wants to share. 
+        * Just took a picture of a famous building or object. Wants to remember its name
+
+    * What will they do when it is open?
+
+    * What is the benefit or outcome of using it?
+
+    * What should they feel when using it?
 
 # Technical
 * External Services
