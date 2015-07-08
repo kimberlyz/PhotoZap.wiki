@@ -15,8 +15,6 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
 * Won't use application daily. Will only use it on trips to different locations or trips with friends
 
 # Experience
-Next list apps you think have a similar look and feel to what you want for your app. Refer back to them for inspiration on how to make interacting with your app consistent and rewarding.
-
 * Why will they choose to open it?
     * Just took a group photo. Wants to share. 
     * Just took a picture of a famous building or object. Wants to remember its name
@@ -32,7 +30,13 @@ Next list apps you think have a similar look and feel to what you want for your 
     * Satisfied/Happy you received a group photo or sent a group photo
     * Happy that you will remember what a photo shows
     * Proud that you personalized a photo 
-
+* Apps with a similar feel/look
+    * Snapchat
+    * Camera 360
+    * Pics Art Photo Studio
+    * Color Cap
+    * Text2Pic
+    * Vintage Typography
 # Technical
 * External Services
     * Facebook API
