@@ -90,6 +90,8 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 * Create user class in app
 * Allow user to get friends
     * 1 day
+* Finish Wireframe
+    * 1 day
 
 ### 5 Weeks Left
 * Allow user to view photos and pick photo to send
