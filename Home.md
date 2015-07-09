@@ -50,7 +50,12 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
     * Album
     * Connect (Set Default)
 * View/View Controllers/Classes
+    * Friend View Controller
+    * Album View Controller?
+    * Camera View Controller?
 * Data Models
+    * User
+    * Photo
 
 # MVP Milestones
 
