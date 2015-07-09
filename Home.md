@@ -1,7 +1,7 @@
 Welcome to the PhotoApp wiki!
 
 # Objective
-PhotoApp lets people caption and share photos with their friends anywhere without using data!
+PhotoZap lets people caption and share photos with their friends anywhere without using data!
 
 # Audience
 * Teenagers and Young Adults
