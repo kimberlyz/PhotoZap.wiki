@@ -91,30 +91,30 @@ Lily and her friends just went on a trip to Spain. They want to remember the nam
 * Allow user to get friends
 * ^ 1 day
 
-* 5 Weeks left:
-    * Allow user to view photos and pick photo to send
-    * ^ 2 days 
+### 5 Weeks Left
+* Allow user to view photos and pick photo to send
+* ^ 2 days 
 
-    * Set up wi fi direct and get users to send photos 
-    * ^ 3 days
+* Set up wi fi direct and get users to send photos 
+* ^ 3 days
 
-* 4 Weeks left: 
-    * Set up Delay Wi Fi and get users to send photos
-    * ^ 3 days
+### 4 Weeks Left
+* Set up Delay Wi Fi and get users to send photos
+* ^ 3 days
 
-    * Set up no delay by using data or both people are connected to wifi
-    * ^ 1 day
+* Set up no delay by using data or both people are connected to wifi
+* ^ 1 day
 
-* 3 Weeks left:
+### 3 Weeks Left
     * Get user to sign in with email address or Facebook
     * ^ 2 days
     * Get captions on photos 
     * ^ 3 days... Cont.
 
-* 2 Weeks left
-    * Get captions working?
-    * ^ ... 5 days
+### 2 Weeks Left
+* Get captions working?
+* ^ ... 5 days
 
-* 1 Week left
-    * Don't freak out
-    * Clean up glitches 
+### 1 Week Left
+* Don't freak out
+* Clean up glitches 
