@@ -53,8 +53,18 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
 * Data Models
 
 # MVP Milestones
-Create user and photo classes in parse
-Create 
+Create user and photo classes in parse and connect to app 
+Create user class in app
+Allow user to get friends
+^ 1 day
+
+Allow user to view photos and pick photo to send
+^ 2 days 
+Set up wi fi direct and get users to send photos 
+^ 3 days
+Get user to sign in with email address or Facebook
+^ 2 days
+
 ##6
 ##5
 ##4
