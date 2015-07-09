@@ -54,32 +54,35 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
 
 # MVP Milestones
 
-6 Weeks left: 
-Create user and photo classes in parse and connect to app 
-Create user class in app
-Allow user to get friends
-^ 1 day
+* 6 Weeks left: 
+    * Create user and photo classes in parse and connect to app 
+    * Create user class in app
+    * Allow user to get friends
+    * ^ 1 day
 
-5 Weeks left:
-Allow user to view photos and pick photo to send
-^ 2 days 
+* 5 Weeks left:
+    * Allow user to view photos and pick photo to send
+    * ^ 2 days 
 
-Set up wi fi direct and get users to send photos 
-^ 3 days
+    * Set up wi fi direct and get users to send photos 
+    * ^ 3 days
 
-4 Weeks left: 
-Set up Delay Wi Fi and get users to send photos
-^ 3 days
+* 4 Weeks left: 
+    * Set up Delay Wi Fi and get users to send photos
+    * ^ 3 days
 
-Set up no delay by using data or both people are connected to wifi
-^ 1 day
+    * Set up no delay by using data or both people are connected to wifi
+    * ^ 1 day
 
-5 Weeks left:
-Get user to sign in with email address or Facebook
-^ 2 days
+* 3 Weeks left:
+    * Get user to sign in with email address or Facebook
+    * ^ 2 days
+    * Get captions on photos 
+    * ^ 3 days... Cont.
 
-Get captions working?
-^ 7 days 
+* 2 Weeks left
+    * Get captions working?
+    * ^ ... 4 days. 
 
 
 
