@@ -41,7 +41,7 @@ Lily and her friends just went on a trip to Spain. They want to remember the nam
     * Vintage Typography
 
 # Technical
-* External Services
+### External Services
     * Facebook API
     * Wi-Fi Direct/Multipeer Connectivity
 * Screens
