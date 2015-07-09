@@ -42,9 +42,9 @@ Lily and her friends just went on a trip to Spain. They want to remember the nam
 
 # Technical
 ### External Services
-    * Facebook API
-    * Wi-Fi Direct/Multipeer Connectivity
-* Screens
+* Facebook API
+* Wi-Fi Direct/Multipeer Connectivity
+### Screens
     * Album
     * Take a Photo
     * Friends
