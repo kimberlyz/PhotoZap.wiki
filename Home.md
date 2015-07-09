@@ -82,13 +82,9 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
 
 * 2 Weeks left
     * Get captions working?
-    * ^ ... 4 days. 
+    * ^ ... 5 days
 
+* 1 Week left
+    * Don't freak out
+    * Clean up glitches 
 
-
-##6
-##5
-##4
-##3
-##2
-##1
