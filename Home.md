@@ -44,42 +44,45 @@ Lily and her friends just went on a trip to Spain. They want to remember the nam
 ### External Services
 * Facebook API
 * Wi-Fi Direct/Multipeer Connectivity
+
 ### Screens
-    * Album
-    * Take a Photo
-    * Friends
-        * Add Friends
-        * Friend Notification
-    * Album
-    * Connect (Set Default)
-* View/View Controllers/Classes
-    * View
-        * Login
-        * PhotoTaker
-        * Friend list
-            * Notifications
-            * Add Friend 
-        * Album - See all photos
-            * See individual photos
-            * Add caption 
-            * Send photos to friends list (Has section of friends you recently sent photos to). 
-        * Wi-Fi Direct - Find nearby users
-    * View Controllers
-        * Friend View Controller
-        * Album View Controller
-        * Camera View Controller
-        * Zap View Controller
-    * Classes
-        * User
-        * Photo
-        * PhotoTakingHelper
-        * ParseHelper
-        * Wi-Fi Direct 
-        * Album 
-* Data Models
+* Album
+* Take a Photo
+* Friends
+    * Add Friends
+    * Friend Notification
+* Album
+* Wi-Fi Direct (find nearby friends)
+
+### View/View Controllers/Classes
+* View
+    * Login
+    * PhotoTaker
+    * Friend list
+        * Notifications
+        * Add Friend 
+    * Album - See all photos
+        * See individual photos
+        * Add caption 
+        * Send photos to friends list (Has section of friends you recently sent photos to). 
+    * Wi-Fi Direct - Find nearby users
+* View Controllers
+    * Friend View Controller
+    * Album View Controller
+    * Camera View Controller
+    * Zap View Controller
+* Classes
     * User
     * Photo
-    * Friend
+    * PhotoTakingHelper
+    * ParseHelper
+    * Wi-Fi Direct 
+    * Album 
+
+### Data Models
+* User
+* Photo
+* Friend
 
 # MVP Milestones
 ## 6 
