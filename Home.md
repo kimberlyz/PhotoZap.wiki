@@ -85,13 +85,11 @@ Lily and her friends just went on a trip to Spain. They want to remember the nam
 * Friend
 
 # MVP Milestones
-### 6 
-
-* 6 Weeks left: 
-    * Create user and photo classes in parse and connect to app 
-    * Create user class in app
-    * Allow user to get friends
-    * ^ 1 day
+### 6 Weeks Left
+* Create user and photo classes in parse and connect to app 
+* Create user class in app
+* Allow user to get friends
+* ^ 1 day
 
 * 5 Weeks left:
     * Allow user to view photos and pick photo to send
