@@ -80,7 +80,9 @@ Lily and her friends just went on a trip to Spain. They want to remember the nam
     * User
     * Photo
     * Friend
+
 # MVP Milestones
+## 6 
 
 * 6 Weeks left: 
     * Create user and photo classes in parse and connect to app 
