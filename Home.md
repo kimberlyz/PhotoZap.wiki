@@ -50,13 +50,26 @@ PhotoApp lets people caption and share photos with their friends anywhere withou
     * Album
     * Connect (Set Default)
 * View/View Controllers/Classes
-    * Friend View Controller
-    * Album View Controller?
-    * Camera View Controller?
+    * View
+        * Login
+        * PhotoTaker
+        * Friend list
+            * Notifications
+            * Add Friend 
+        * Album - See all photos
+            * See individual photos
+            * Add caption 
+            * Send photos to friends list (Has section of friends you recently sent photos to). 
+        * Wi-Fi Direct - Find nearby users
+    * View Controllers
+        * Friend View Controller
+        * Album View Controller
+        * Camera View Controller
+        * Zap View Controller
 * Data Models
     * User
     * Photo
-
+    * Friend
 # MVP Milestones
 
 * 6 Weeks left: 
