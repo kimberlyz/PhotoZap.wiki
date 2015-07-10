@@ -5,7 +5,7 @@ PhotoZap lets people caption and share photos with their friends anywhere withou
 
 # Audience
 * Teenagers and Young Adults
-* 13 - 23
+* 16 - 23
 * English Speakers
 * Enjoys taking group photos and sharing them with friends
 * Dislikes uploading photos to facebook or other social medias
