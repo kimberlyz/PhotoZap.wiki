@@ -51,7 +51,8 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 * Friends
     * Add Friends
     * Friend Notification
-* Album
+* View Photos
+* Caption Photos
 * Wi-Fi Direct (find nearby friends)
 
 ### View/View Controllers/Classes
