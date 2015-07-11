@@ -54,6 +54,7 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 * View Photos
 * Caption Photos
 * Wi-Fi Direct (find nearby friends)
+* Screen for selecting with photos to send to which friends
 
 ### View/View Controllers/Classes
 * View
@@ -71,7 +72,6 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
     * Friend View Controller
     * Album View Controller
     * Camera View Controller
-    * Zap View Controller
 * Classes
     * User
     * Photo
@@ -79,6 +79,9 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
     * ParseHelper
     * Wi-Fi Direct 
     * Album 
+    * Caption?
+    * Manages Wi-Fi Direct
+    * How to fail data transfer
 
 ### Data Models
 * User
