@@ -102,7 +102,7 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 * Allow user to view photos and pick photo to send
     * 2 days :)
 * Set up wi fi direct and get users to send photos 
-    * Get sent photos downloaded to phone's camera roll automatically 
+    * Get sent photos downloaded to phone's camera roll automatically :)
     * Get thumbnail to appear and automatically download 
     * When thumbnail appears, get choice to download or not 
     * Take photo and automatically send it to another person 
