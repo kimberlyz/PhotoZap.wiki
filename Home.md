@@ -91,7 +91,7 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 # MVP Milestones
 ### 6 Weeks Left
 * Create user and photo classes in parse and connect to app 
-* Create user class in app
+* Create user class in app? Maybe unnecessary.
 * Allow user to get friends
     * 1 day
 * Finish Wireframe
