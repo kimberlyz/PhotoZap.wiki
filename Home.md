@@ -95,16 +95,16 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 * Allow user to get friends
     * 1 day 
     * Finish later. Make previous friend relationships are remembered when app is restarted or screens change :/
-* Finish Wireframe
-    * 1 day :)
+* Finish Wireframe :)
+    * 1 day 
 
 ### 5 Weeks Left
-* Allow user to view photos and pick photo to send
-    * 2 days :)
-* Set up wi fi direct and get users to send photos 
+* Allow user to view photos and pick photo to send :)
+    * 2 days 
+* Set up wi fi direct and get users to send photos :)
     * Get sent photos downloaded to phone's camera roll automatically :)
-    * Get thumbnail to appear and automatically download 
-    * When thumbnail appears, get choice to download or not 
+    * Get thumbnail to appear and automatically download :)
+    * When thumbnail appears, get choice to download or not :)
     * 3 days total 
 
 ### 4 Weeks Left: July 20th
