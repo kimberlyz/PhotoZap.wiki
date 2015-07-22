@@ -1,5 +1,5 @@
 Welcome to the PhotoApp wiki!
-- [X]
+
 # Objective
 PhotoZap lets people caption and share photos with their friends anywhere without using data!
 
@@ -90,11 +90,11 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 
 # MVP Milestones
 ### 6 Weeks Left
-* Create user and photo classes in parse and connect to app 
-* Create user class in app? Maybe unnecessary.
+* Create user and photo classes in parse and connect to app [X]
+* Create user class in app? Maybe unnecessary. [ ]
 * Allow user to get friends
     * 1 day 
-    * :/ Finish later. Make previous friend relationships are remembered when app is restarted or screens change
+    * Finish later. Make previous friend relationships are remembered when app is restarted or screens change [ ]
 * Finish Wireframe
     * 1 day :)
 
