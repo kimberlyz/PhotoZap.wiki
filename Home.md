@@ -108,24 +108,25 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
     * 3 days total 
 
 ### 4 Weeks Left: July 20th
-* Set up album and photos 
-    * 5 days cont.
-
-### 3 Weeks Left: July 27th
-* Set up album and photos/captions 
-    * cont. 3 days
-* Get users to choose multiple photos when sending photos
-    * 1 day
-* Get sending multiple photos to multiple users to work
-    * 1 day
-
-### 2 Weeks Left: August 3rd
 * Set up Delay Wi Fi and get users to send photos
     * 3 days
 * Set up no delay by using data or both people are connected to wifi
     * 1 day
 * Get user to sign in with email address or Facebook
     * 1 days
+
+
+### 3 Weeks Left: July 27th
+* Get users to choose multiple photos when sending photos
+    * 1 day
+* Get sending multiple photos to multiple users to work
+    * 1 day
+* Set up album and photos 
+    * 3 days cont.
+
+### 2 Weeks Left: August 3rd
+* Set up album and photos/captions 
+    * cont. 5 days
 
 ### 1 Week Left: August 10th
 * Don't freak out
