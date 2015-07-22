@@ -90,11 +90,11 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 
 # MVP Milestones
 ### 6 Weeks Left
-* Create user and photo classes in parse and connect to app [X]
-* Create user class in app? Maybe unnecessary. []
+* Create user and photo classes in parse and connect to app :)
+* Create user class in app? Maybe unnecessary. 
 * Allow user to get friends
     * 1 day 
-    * Finish later. Make previous friend relationships are remembered when app is restarted or screens change []
+    * Finish later. Make previous friend relationships are remembered when app is restarted or screens change :/
 * Finish Wireframe
     * 1 day :)
 
@@ -105,25 +105,26 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
     * Get sent photos downloaded to phone's camera roll automatically :)
     * Get thumbnail to appear and automatically download 
     * When thumbnail appears, get choice to download or not 
-    * Take photo and automatically send it to another person 
     * 3 days total 
 
-### 4 Weeks Left
+### 4 Weeks Left: July 20th
+* Set up album and photos 
+    * 5 days
+
+### 3 Weeks Left: July 27th
+* Get users to choose multiple photos when sending photos
+    * 1 day
+* Get sending multiple photos to multiple users to work
+    * 1 day
+
+### 2 Weeks Left: August 3rd
 * Set up Delay Wi Fi and get users to send photos
     * 3 days
 * Set up no delay by using data or both people are connected to wifi
     * 1 day
-
-### 3 Weeks Left
 * Get user to sign in with email address or Facebook
-    * 2 days
-* Get captions on photos   
-    * 3 days... Cont.
+    * 1 days
 
-### 2 Weeks Left
-* Get captions working?
-    * ... 5 days
-
-### 1 Week Left
+### 1 Week Left: August 10th
 * Don't freak out
 * Clean up glitches 
