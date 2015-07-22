@@ -109,9 +109,11 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 
 ### 4 Weeks Left: July 20th
 * Set up album and photos 
-    * 5 days
+    * 5 days cont.
 
 ### 3 Weeks Left: July 27th
+* Set up album and photos/captions 
+    * cont. 3 days
 * Get users to choose multiple photos when sending photos
     * 1 day
 * Get sending multiple photos to multiple users to work
