@@ -1,5 +1,5 @@
 Welcome to the PhotoApp wiki!
-
+- [ ]
 # Objective
 PhotoZap lets people caption and share photos with their friends anywhere without using data!
 
