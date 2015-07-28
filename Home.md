@@ -128,14 +128,23 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
         * 2 days
 
 ### 2 Weeks Left: August 3rd
-    * Get 
-* Set up no delay by using data or both people are connected to wifi
-    * 1 day
+    * Get wi-fi delay working
+        * Set up realm/save objects into Realm
+            * 1 day
+        * Retrieve objects from Realm and upload to Parse
+            * 1 day
+        * Set up Zap view controller: Received and pending zaps
+        * Download from Parse when received
+            * 1 day
+    * Get wi-fi delay to work in sequence of sending photos
+        * 2 day
+
+### 1 Week Left: August 10th
 * Get user to sign in with email address or Facebook
-    * 1 days
+    * 1 day
 * Get users to choose multiple photos when sending photos
     * 1 day
 * Get sending multiple photos to multiple users to work
     * 1 day
-
-### 1 Week Left: August 10th
+* Set up no delay by using data or both people are connected to wifi
+    * 1 day
