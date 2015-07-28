@@ -15,8 +15,6 @@ PhotoZap lets people caption and share photos with their friends anywhere withou
 * Won't use application daily. Will only use it on trips to different locations or trips with friends
 
 # Experience
-Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. They love to hang out and go on adventures, taking photos to remember what they saw and did. They want to remember the names of all the famous buildings and objects they took photos of that day, so they open PhotoZap throughout the day to caption their photos. They also end up going to a beach in Spain and take multiple group photos there. They all want a copy of the group photo on their own phone, but they don't want to use up all their data to send the photos to each other. As a result, they use PhotoZap to instantly send the photos without using data. Now, they're happy that they are able to remember the names of everything they saw, and they don't have to worry that their friend will forget to send them the group photo. 
-
 * Why will they choose to open it?
     * Just took a group photo. Wants to share. 
     * Just took a picture of a famous building or object. Wants to remember its name
@@ -128,16 +126,16 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
         * 2 days
 
 ### 2 Weeks Left: August 3rd
-    * Get wi-fi delay working
-        * Set up realm/save objects into Realm
-            * 1 day
-        * Retrieve objects from Realm and upload to Parse
-            * 1 day
-        * Set up Zap view controller: Received and pending zaps
-        * Download from Parse when received
-            * 1 day
-    * Get wi-fi delay to work in sequence of sending photos
-        * 2 day
+* Get wi-fi delay working
+    * Set up realm/save objects into Realm
+        * 1 day
+    * Retrieve objects from Realm and upload to Parse
+        * 1 day
+    * Set up Zap view controller: Received and pending zaps
+    * Download from Parse when received
+        * 1 day
+* Get wi-fi delay to work in sequence of sending photos
+    * 2 day
 
 ### 1 Week Left: August 10th
 * Get user to sign in with email address or Facebook
