@@ -134,7 +134,7 @@ PhotoZap lets people caption and share photos with their friends anywhere withou
     * Set up Zap view controller: Received and pending zaps
     * Download from Parse when received
         * 1 day
-* Get wi-fi delay to work in sequence of sending photos
+* Get wi-fi delay and wi-fi direct to work in sequence of sending photos
     * 2 day
 
 ### 1 Week Left: August 10th
