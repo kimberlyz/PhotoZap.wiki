@@ -108,10 +108,27 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
     * 3 days total 
 
 ### 4 Weeks Left: July 20th
-* Set up Delay Wi Fi and get users to send photos
-    * 5 days
+* Tried to get captions set up with Cocoa pods
+    * 3 days
+* Decided to remove caption functionality from the app
+* From user input, redesigned application
+    * 1 day
+* Worked on getting friend sections: request, pending, all friends
+    * 1 day
 
 ### 3 Weeks Left: July 27th
+* Work on sending/accepting friend requests
+    * Get friendship objects to show up and be accurately reflected in Parse
+    * Get friends to show up in all friends section
+    * Get pending friends to show up in pending users section
+    * Get friend requests to show up in friend request section
+    * Get all friends section to only show people you search up instead of all users (maybe wait till the end to make it easy to see whether friend buttons and such are working)
+        * 3 days
+    * Get sequence of sending photos to show up: album, wi-fi direct/wi-fi delay, friends
+        * 2 days
+
+### 2 Weeks Left: August 3rd
+    * Get 
 * Set up no delay by using data or both people are connected to wifi
     * 1 day
 * Get user to sign in with email address or Facebook
@@ -121,12 +138,4 @@ Lily is a 17-year-old girl. She and her friends just went on a trip to Spain. Th
 * Get sending multiple photos to multiple users to work
     * 1 day
 
-### 2 Weeks Left: August 3rd
-* Set up album and photos 
-    * 5 days cont.
-
 ### 1 Week Left: August 10th
-* Set up album and photos/captions 
-    * cont. 3 days
-* Don't freak out
-* Clean up glitches 
