@@ -82,9 +82,10 @@ PhotoZap lets people caption and share photos with their friends anywhere withou
     * How to fail data transfer
 
 ### Data Models
+* Notification
+* Image
+* Friendship
 * User
-* Photo
-* Friend
 
 # MVP Milestones
 ### 6 Weeks Left: July 6th
