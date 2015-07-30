@@ -117,13 +117,12 @@ PhotoZap lets people caption and share photos with their friends anywhere withou
 
 ### 3 Weeks Left: July 27th
 * Work on sending/accepting friend requests
-    [x] Get friendship objects to show up and be accurately reflected in Parse :)
+    * Get friendship objects to show up and be accurately reflected in Parse :)
     * Get friends to show up in all friends section :)
-    * Get pending friends to show up in pending users section
-    * Get friend requests to show up in friend request section
+    * Get friend requests to show up in friend request section :)
     * Get all friends section to only show people you search up instead of all users (maybe wait till the end to make it easy to see whether friend buttons and such are working)
         * 3 days
-    * Get sequence of sending photos to show up: album, wi-fi direct/wi-fi delay, friends
+    * Get sequence of sending photos to show up: wi-fi direct/wi-fi delay, album, friends
         * 2 days
 
 ### 2 Weeks Left: August 3rd
