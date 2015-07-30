@@ -88,16 +88,14 @@ PhotoZap lets people caption and share photos with their friends anywhere withou
 * User
 
 # MVP Milestones
-### 6 Weeks Left: July 6th
+### 6 Weeks Left: July 6th :)
 * Create user and photo classes in parse and connect to app :)
-* Create user class in app? Maybe unnecessary. 
-* Allow user to get friends
+* Allow user to get friends :)
     * 1 day 
-    * Finish later. Make previous friend relationships are remembered when app is restarted or screens change :/
 * Finish Wireframe :)
     * 1 day 
 
-### 5 Weeks Left: July 13th
+### 5 Weeks Left: July 13th :)
 * Allow user to view photos and pick photo to send :)
     * 2 days 
 * Set up wi fi direct and get users to send photos :)
@@ -106,7 +104,7 @@ PhotoZap lets people caption and share photos with their friends anywhere withou
     * When thumbnail appears, get choice to download or not :)
     * 3 days total 
 
-### 4 Weeks Left: July 20th
+### 4 Weeks Left: July 20th :)
 * Tried to get captions set up with Cocoa pods
     * 3 days
 * Decided to remove caption functionality from the app
@@ -116,7 +114,7 @@ PhotoZap lets people caption and share photos with their friends anywhere withou
     * 1 day
 
 ### 3 Weeks Left: July 27th
-* Work on sending/accepting friend requests
+* Work on sending/accepting friend requests :)
     * Get friendship objects to show up and be accurately reflected in Parse :)
     * Get friends to show up in all friends section :)
     * Get friend requests to show up in friend request section :)
